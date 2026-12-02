@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-29T18:38:02.496673+00:00",
+  "generatedAt": "2026-12-02T07:45:24.029528+00:00",
   "note": "playRate is the share of listed players who recorded a stat line. productionRatio is their output in listed weeks against their own baseline in unlisted weeks \u2014 a player compared to himself, because comparing hurt players to healthy ones mostly measures that better players get listed less often.",
   "season": 2026,
   "statuses": {
     "Doubtful": {
-      "observations": 554,
+      "observations": 555,
       "playRate": 0.0072,
       "playedObservations": 4,
       "productionRatio": null,
       "status": "Doubtful"
     },
     "Out": {
-      "observations": 3448,
+      "observations": 3475,
       "playRate": 0.0003,
       "playedObservations": 1,
       "productionRatio": null,
       "status": "Out"
     },
     "Questionable": {
-      "observations": 4711,
-      "playRate": 0.5924,
-      "playedObservations": 2454,
-      "productionRatio": 0.7761,
+      "observations": 4729,
+      "playRate": 0.5925,
+      "playedObservations": 2460,
+      "productionRatio": 0.7769,
       "status": "Questionable"
     }
   },
-  "week": 12
+  "week": 13
 }

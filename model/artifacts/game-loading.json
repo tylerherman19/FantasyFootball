@@ -7,31 +7,31 @@
   },
   "caveat": "These numbers are NOT wired into GAME_LOADING. Every estimator here correlates one fantasy score against another, so all of them net the game effect against target competition and cannot separate the two. They establish that the asserted values are too high, not what the right values are. A correct estimate needs an exogenous game measure - the Vegas total, or drive-level simulation - per docs/PLAN.md v3.",
   "firstSeason": 2016,
-  "generatedAt": "2026-12-03T12:25:33.962775+00:00",
+  "generatedAt": "2026-12-04T18:52:31.520751+00:00",
   "method": "Squared correlation between a player's deviation from his own mean and his TEAM-MATES' deviation from theirs that week \u2014 leave-one-out, so a quarterback is not correlated against a total he dominates. The share of his weekly variance the game environment explains, which is what GAME_LOADING is defined to be.",
   "positions": {
     "QB": {
       "gameTotalCorrelation": 0.4099,
       "loading": 0.1808,
-      "observations": 6691,
+      "observations": 6693,
       "teamScoreCorrelation": 0.4252
     },
     "RB": {
-      "gameTotalCorrelation": 0.1436,
+      "gameTotalCorrelation": 0.1438,
       "loading": 0.0518,
-      "observations": 15962,
-      "teamScoreCorrelation": 0.2275
+      "observations": 15966,
+      "teamScoreCorrelation": 0.2277
     },
     "TE": {
-      "gameTotalCorrelation": 0.1395,
+      "gameTotalCorrelation": 0.1396,
       "loading": 0.0191,
-      "observations": 12667,
-      "teamScoreCorrelation": 0.1381
+      "observations": 12672,
+      "teamScoreCorrelation": 0.1382
     },
     "WR": {
       "gameTotalCorrelation": 0.1745,
       "loading": 0.0313,
-      "observations": 25414,
+      "observations": 25429,
       "teamScoreCorrelation": 0.177
     }
   }
